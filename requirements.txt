@@ -1,0 +1,17 @@
+# Core PDF Processing
+pdfminer.six==20221105
+PyMuPDF>=1.23.0
+pdfplumber>=0.10.0
+
+# Image Processing
+Pillow>=10.0.0
+
+# OCR (Optional but recommended)
+pytesseract>=0.3.10
+
+# Data Validation and Models
+pydantic>=2.0.0
+
+# Optional: For better table extraction
+# Uncomment if you want to use Camelot
+# camelot-py[cv]>=0.11.0
